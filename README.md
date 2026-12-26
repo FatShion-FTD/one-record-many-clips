@@ -1,7 +1,5 @@
 # One Record, Many Clips: Silent Failures of DP-SGD Engines under Weight Sharing
 
-Anonymous code release accompanying the submission *"One Record, Many Clips: Silent Failures of DP-SGD Engines under Weight Sharing"*.
-
 Hook-based differentially private SGD (DP-SGD) engines such as `fastDP 2.0.0` assume that each trainable module executes once per step. Architectural weight sharing breaks this invariant across four common NLP topologies: tied input-output embeddings (`BERT`, `DistilBERT`, `GPT-2`, `SmolLM2`, `Qwen2.5`, `T5`), cross-layer shared transformers (`ALBERT`), Siamese bi-encoders (`BERT`, `RoBERTa`), and recurrent-depth looped LLMs (`Ouro-1.4B`, `Parcae-1.3B`).
 
 This repository provides:
