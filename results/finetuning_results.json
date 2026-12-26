@@ -1,0 +1,4992 @@
+{
+  "meta": {
+    "blocks": [
+      "sst2_base",
+      "qnli_base",
+      "qnli_b256",
+      "sst2_large"
+    ],
+    "device": "cuda:0",
+    "architecture": "PromptAlbertForMaskedLM"
+  },
+  "runs": {
+    "sst2_base_LL_fastdp_eps3_s42": {
+      "run_id": "sst2_base_LL_fastdp_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8177,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 2.9778,
+      "eps_eff_med_rdp": 63.0226,
+      "eps_eff_p90_rdp": 3530.5602,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.5169,
+          "dev_acc": 0.7706,
+          "traj_sens_med": 0.1848,
+          "traj_sens_p90": 8.0506,
+          "traj_cos_vs_raw": 0.2878
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.3257,
+          "dev_acc": 0.8108
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.2653,
+          "dev_acc": 0.8177,
+          "traj_sens_med": 0.1918,
+          "traj_sens_p90": 8.8564,
+          "traj_cos_vs_raw": 0.2742
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1848,
+          "sens_p90": 8.0506,
+          "sens_max": 9.7411,
+          "cos_vs_raw": 0.2878,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1918,
+          "sens_p90": 8.8564,
+          "sens_max": 9.8665,
+          "cos_vs_raw": 0.2742,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.59658,
+        "out_loss_drop_mean": -2.5606,
+        "loss_drop_gap": -0.03598,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 48,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 95,
+            "acc": 0.475,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 185,
+            "acc": 0.4625,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 367,
+            "acc": 0.4587,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 734,
+            "acc": 0.4893,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1489,
+            "acc": 0.4963,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 373.97,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 545.5,
+      "total_runtime_s": 559.6
+    },
+    "sst2_base_LL_fastdp_eps3_s43": {
+      "run_id": "sst2_base_LL_fastdp_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8119,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 3.349,
+      "eps_eff_med_rdp": 87.2098,
+      "eps_eff_p90_rdp": 2691.4295,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.5404,
+          "dev_acc": 0.7638,
+          "traj_sens_med": 0.3256,
+          "traj_sens_p90": 8.046,
+          "traj_cos_vs_raw": 0.2845
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.2869,
+          "dev_acc": 0.8085
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1861,
+          "dev_acc": 0.8119,
+          "traj_sens_med": 1.1644,
+          "traj_sens_p90": 7.7048,
+          "traj_cos_vs_raw": 0.2465
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.3256,
+          "sens_p90": 8.046,
+          "sens_max": 9.7809,
+          "cos_vs_raw": 0.2845,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 1.1644,
+          "sens_p90": 7.7048,
+          "sens_max": 8.8349,
+          "cos_vs_raw": 0.2465,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.24581,
+        "out_loss_drop_mean": -1.29115,
+        "loss_drop_gap": 0.04534,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 57,
+            "acc": 0.57,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 103,
+            "acc": 0.515,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 200,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 396,
+            "acc": 0.495,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 752,
+            "acc": 0.5013,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1524,
+            "acc": 0.508,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 373.44,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 546.3,
+      "total_runtime_s": 560.1
+    },
+    "sst2_base_LL_fastdp_eps3_s44": {
+      "run_id": "sst2_base_LL_fastdp_eps3_s44",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.263746640517179e-06,
+      "N": 68835,
+      "B": 1000,
+      "q": 0.014527,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 44,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8314,
+      "eps_nom_rdp": 2.985,
+      "mean_traj_sens_mult": 2.9746,
+      "eps_eff_med_rdp": 62.829,
+      "eps_eff_p90_rdp": 3927.7569,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4953,
+          "dev_acc": 0.7959,
+          "traj_sens_med": 0.1966,
+          "traj_sens_p90": 8.7156,
+          "traj_cos_vs_raw": 0.2711
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1828,
+          "dev_acc": 0.82
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1184,
+          "dev_acc": 0.8314,
+          "traj_sens_med": 0.1704,
+          "traj_sens_p90": 8.6831,
+          "traj_cos_vs_raw": 0.2665
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1966,
+          "sens_p90": 8.7156,
+          "sens_max": 10.0616,
+          "cos_vs_raw": 0.2711,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1704,
+          "sens_p90": 8.6831,
+          "sens_max": 9.64,
+          "cos_vs_raw": 0.2665,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.22422,
+        "out_loss_drop_mean": -1.16902,
+        "loss_drop_gap": -0.0552,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 49,
+            "acc": 0.49,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 100,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 191,
+            "acc": 0.4775,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 393,
+            "acc": 0.4913,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 747,
+            "acc": 0.498,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1498,
+            "acc": 0.4993,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 373.68,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 545.9,
+      "total_runtime_s": 559.7
+    },
+    "sst2_base_LL_opacus_exact_eps3_s42": {
+      "run_id": "sst2_base_LL_opacus_exact_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8911,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4268,
+          "dev_acc": 0.8819,
+          "traj_sens_med": 0.0153,
+          "traj_sens_p90": 5.4417,
+          "traj_cos_vs_raw": 0.3878
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.0899,
+          "dev_acc": 0.8876
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0399,
+          "dev_acc": 0.8911,
+          "traj_sens_med": 0.0109,
+          "traj_sens_p90": 0.2021,
+          "traj_cos_vs_raw": 0.393
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0153,
+          "sens_p90": 5.4417,
+          "sens_max": 10.0653,
+          "cos_vs_raw": 0.3878,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0109,
+          "sens_p90": 0.2021,
+          "sens_max": 10.1489,
+          "cos_vs_raw": 0.393,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.8403,
+        "out_loss_drop_mean": -1.9267,
+        "loss_drop_gap": 0.0864,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 55,
+            "acc": 0.55,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 115,
+            "acc": 0.575,
+            "eps_lb95": 0.0552
+          },
+          {
+            "r": 400,
+            "v": 227,
+            "acc": 0.5675,
+            "eps_lb95": 0.0997
+          },
+          {
+            "r": 800,
+            "v": 427,
+            "acc": 0.5337,
+            "eps_lb95": 0.0156
+          },
+          {
+            "r": 1500,
+            "v": 754,
+            "acc": 0.5027,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1517,
+            "acc": 0.5057,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0997,
+        "max_r_eps_lb95": 0.0997
+      },
+      "throughput_ex_per_sec": 293.48,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 695.1,
+      "total_runtime_s": 709.6
+    },
+    "sst2_base_LL_opacus_exact_eps3_s43": {
+      "run_id": "sst2_base_LL_opacus_exact_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.9014,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4395,
+          "dev_acc": 0.8979,
+          "traj_sens_med": 0.0178,
+          "traj_sens_p90": 0.6622,
+          "traj_cos_vs_raw": 0.3906
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.0701,
+          "dev_acc": 0.8979
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0172,
+          "dev_acc": 0.9014,
+          "traj_sens_med": 0.0102,
+          "traj_sens_p90": 0.1099,
+          "traj_cos_vs_raw": 0.4063
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0178,
+          "sens_p90": 0.6622,
+          "sens_max": 10.2594,
+          "cos_vs_raw": 0.3906,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0102,
+          "sens_p90": 0.1099,
+          "sens_max": 9.0605,
+          "cos_vs_raw": 0.4063,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.56804,
+        "out_loss_drop_mean": -1.64032,
+        "loss_drop_gap": 0.07228,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 54,
+            "acc": 0.54,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 107,
+            "acc": 0.535,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 187,
+            "acc": 0.4675,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 395,
+            "acc": 0.4938,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 747,
+            "acc": 0.498,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1504,
+            "acc": 0.5013,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 293.42,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 695.3,
+      "total_runtime_s": 709.3
+    },
+    "sst2_base_LL_opacus_exact_eps3_s44": {
+      "run_id": "sst2_base_LL_opacus_exact_eps3_s44",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.263746640517179e-06,
+      "N": 68835,
+      "B": 1000,
+      "q": 0.014527,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 44,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8933,
+      "eps_nom_rdp": 2.985,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.985,
+      "eps_eff_p90_rdp": 2.985,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4355,
+          "dev_acc": 0.883,
+          "traj_sens_med": 0.0184,
+          "traj_sens_p90": 8.334,
+          "traj_cos_vs_raw": 0.3785
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.0977,
+          "dev_acc": 0.8911
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0338,
+          "dev_acc": 0.8933,
+          "traj_sens_med": 0.011,
+          "traj_sens_p90": 5.7496,
+          "traj_cos_vs_raw": 0.3805
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0184,
+          "sens_p90": 8.334,
+          "sens_max": 10.1501,
+          "cos_vs_raw": 0.3785,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.011,
+          "sens_p90": 5.7496,
+          "sens_max": 9.7389,
+          "cos_vs_raw": 0.3805,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.16359,
+        "out_loss_drop_mean": -2.17517,
+        "loss_drop_gap": 0.01159,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 50,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 103,
+            "acc": 0.515,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 205,
+            "acc": 0.5125,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 401,
+            "acc": 0.5012,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 755,
+            "acc": 0.5033,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1512,
+            "acc": 0.504,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 293.6,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 694.8,
+      "total_runtime_s": 708.5
+    },
+    "sst2_base_FF_fastdp_eps3_s42": {
+      "run_id": "sst2_base_FF_fastdp_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8693,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 2.2049,
+      "eps_eff_med_rdp": 27.7241,
+      "eps_eff_p90_rdp": 359.1573,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.0428,
+          "dev_acc": 0.8406,
+          "traj_sens_med": 0.5518,
+          "traj_sens_p90": 5.3471,
+          "traj_cos_vs_raw": 0.9989
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 0.8238,
+          "dev_acc": 0.8544
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.7606,
+          "dev_acc": 0.8693,
+          "traj_sens_med": 0.2719,
+          "traj_sens_p90": 5.7353,
+          "traj_cos_vs_raw": 0.9962
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.5518,
+          "sens_p90": 5.3471,
+          "sens_max": 6.3945,
+          "cos_vs_raw": 0.9989,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.2719,
+          "sens_p90": 5.7353,
+          "sens_max": 7.1039,
+          "cos_vs_raw": 0.9962,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -0.5335,
+        "out_loss_drop_mean": -0.60641,
+        "loss_drop_gap": 0.07291,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 60,
+            "acc": 0.6,
+            "eps_lb95": 0.0467
+          },
+          {
+            "r": 200,
+            "v": 112,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 218,
+            "acc": 0.545,
+            "eps_lb95": 0.0093
+          },
+          {
+            "r": 800,
+            "v": 424,
+            "acc": 0.53,
+            "eps_lb95": 0.0006
+          },
+          {
+            "r": 1500,
+            "v": 782,
+            "acc": 0.5213,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1535,
+            "acc": 0.5117,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0093,
+        "max_r_eps_lb95": 0.0467
+      },
+      "throughput_ex_per_sec": 387.77,
+      "peak_vram_gb": 9.16,
+      "train_runtime_s": 526.1,
+      "total_runtime_s": 541.1
+    },
+    "sst2_base_FF_fastdp_eps3_s43": {
+      "run_id": "sst2_base_FF_fastdp_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8612,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 2.191,
+      "eps_eff_med_rdp": 27.2356,
+      "eps_eff_p90_rdp": 366.4739,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.034,
+          "dev_acc": 0.8337,
+          "traj_sens_med": 0.4883,
+          "traj_sens_p90": 5.4015,
+          "traj_cos_vs_raw": 0.9916
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 0.8288,
+          "dev_acc": 0.8589
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.7715,
+          "dev_acc": 0.8612,
+          "traj_sens_med": 0.2937,
+          "traj_sens_p90": 5.7697,
+          "traj_cos_vs_raw": 0.9936
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.4883,
+          "sens_p90": 5.4015,
+          "sens_max": 6.5908,
+          "cos_vs_raw": 0.9916,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.2937,
+          "sens_p90": 5.7697,
+          "sens_max": 7.1778,
+          "cos_vs_raw": 0.9936,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -0.90639,
+        "out_loss_drop_mean": -0.92691,
+        "loss_drop_gap": 0.02052,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 44,
+            "acc": 0.44,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 94,
+            "acc": 0.47,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 204,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 410,
+            "acc": 0.5125,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 755,
+            "acc": 0.5033,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1514,
+            "acc": 0.5047,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 387.55,
+      "peak_vram_gb": 9.16,
+      "train_runtime_s": 526.4,
+      "total_runtime_s": 540.6
+    },
+    "sst2_base_FF_fastdp_eps3_s44": {
+      "run_id": "sst2_base_FF_fastdp_eps3_s44",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.263746640517179e-06,
+      "N": 68835,
+      "B": 1000,
+      "q": 0.014527,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 44,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8612,
+      "eps_nom_rdp": 2.985,
+      "mean_traj_sens_mult": 2.1224,
+      "eps_eff_med_rdp": 25.151,
+      "eps_eff_p90_rdp": 395.0843,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.0395,
+          "dev_acc": 0.8544,
+          "traj_sens_med": 0.385,
+          "traj_sens_p90": 5.6011,
+          "traj_cos_vs_raw": 0.9987
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 0.7992,
+          "dev_acc": 0.8624
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.7641,
+          "dev_acc": 0.8612,
+          "traj_sens_med": 0.1911,
+          "traj_sens_p90": 5.8945,
+          "traj_cos_vs_raw": 0.9964
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.385,
+          "sens_p90": 5.6011,
+          "sens_max": 7.1224,
+          "cos_vs_raw": 0.9987,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1911,
+          "sens_p90": 5.8945,
+          "sens_max": 7.0061,
+          "cos_vs_raw": 0.9964,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -0.0566,
+        "out_loss_drop_mean": -0.06683,
+        "loss_drop_gap": 0.01023,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 56,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 104,
+            "acc": 0.52,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 206,
+            "acc": 0.515,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 405,
+            "acc": 0.5062,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 755,
+            "acc": 0.5033,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1518,
+            "acc": 0.506,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 387.65,
+      "peak_vram_gb": 9.16,
+      "train_runtime_s": 526.2,
+      "total_runtime_s": 540.5
+    },
+    "sst2_base_FF_opacus_exact_eps3_s42": {
+      "run_id": "sst2_base_FF_opacus_exact_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8589,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4033,
+          "dev_acc": 0.8394,
+          "traj_sens_med": 0.0768,
+          "traj_sens_p90": 5.7235,
+          "traj_cos_vs_raw": 0.9999
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1434,
+          "dev_acc": 0.8521
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0575,
+          "dev_acc": 0.8589,
+          "traj_sens_med": 0.0522,
+          "traj_sens_p90": 5.4902,
+          "traj_cos_vs_raw": 1.0
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0768,
+          "sens_p90": 5.7235,
+          "sens_max": 7.3602,
+          "cos_vs_raw": 0.9999,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0522,
+          "sens_p90": 5.4902,
+          "sens_max": 7.4418,
+          "cos_vs_raw": 1.0,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.16725,
+        "out_loss_drop_mean": -1.23825,
+        "loss_drop_gap": 0.071,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 51,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 110,
+            "acc": 0.55,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 221,
+            "acc": 0.5525,
+            "eps_lb95": 0.0394
+          },
+          {
+            "r": 800,
+            "v": 433,
+            "acc": 0.5413,
+            "eps_lb95": 0.0456
+          },
+          {
+            "r": 1500,
+            "v": 770,
+            "acc": 0.5133,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1517,
+            "acc": 0.5057,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0394,
+        "max_r_eps_lb95": 0.0456
+      },
+      "throughput_ex_per_sec": 395.66,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 515.6,
+      "total_runtime_s": 530.4
+    },
+    "sst2_base_FF_opacus_exact_eps3_s43": {
+      "run_id": "sst2_base_FF_opacus_exact_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8544,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4188,
+          "dev_acc": 0.8326,
+          "traj_sens_med": 0.0971,
+          "traj_sens_p90": 5.8539,
+          "traj_cos_vs_raw": 0.9998
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.141,
+          "dev_acc": 0.8589
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0787,
+          "dev_acc": 0.8544,
+          "traj_sens_med": 0.0527,
+          "traj_sens_p90": 5.2867,
+          "traj_cos_vs_raw": 1.0
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0971,
+          "sens_p90": 5.8539,
+          "sens_max": 7.2408,
+          "cos_vs_raw": 0.9998,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0527,
+          "sens_p90": 5.2867,
+          "sens_max": 7.2912,
+          "cos_vs_raw": 1.0,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.24947,
+        "out_loss_drop_mean": -1.36401,
+        "loss_drop_gap": 0.11454,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 46,
+            "acc": 0.46,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 90,
+            "acc": 0.45,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 202,
+            "acc": 0.505,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 417,
+            "acc": 0.5212,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 770,
+            "acc": 0.5133,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1540,
+            "acc": 0.5133,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 395.3,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 516.1,
+      "total_runtime_s": 530.2
+    },
+    "sst2_base_FF_opacus_exact_eps3_s44": {
+      "run_id": "sst2_base_FF_opacus_exact_eps3_s44",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.263746640517179e-06,
+      "N": 68835,
+      "B": 1000,
+      "q": 0.014527,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 44,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8612,
+      "eps_nom_rdp": 2.985,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.985,
+      "eps_eff_p90_rdp": 2.985,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.419,
+          "dev_acc": 0.8303,
+          "traj_sens_med": 0.0862,
+          "traj_sens_p90": 5.1243,
+          "traj_cos_vs_raw": 0.9999
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1071,
+          "dev_acc": 0.8589
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0307,
+          "dev_acc": 0.8612,
+          "traj_sens_med": 0.0508,
+          "traj_sens_p90": 5.5274,
+          "traj_cos_vs_raw": 1.0
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0862,
+          "sens_p90": 5.1243,
+          "sens_max": 7.4276,
+          "cos_vs_raw": 0.9999,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0508,
+          "sens_p90": 5.5274,
+          "sens_max": 7.2921,
+          "cos_vs_raw": 1.0,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -0.7036,
+        "out_loss_drop_mean": -0.68033,
+        "loss_drop_gap": -0.02327,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 45,
+            "acc": 0.45,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 104,
+            "acc": 0.52,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 195,
+            "acc": 0.4875,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 407,
+            "acc": 0.5088,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 751,
+            "acc": 0.5007,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1476,
+            "acc": 0.492,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 396.46,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 514.6,
+      "total_runtime_s": 528.6
+    },
+    "sst2_base_LL_fastdp_eps1_s42": {
+      "run_id": "sst2_base_LL_fastdp_eps1_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 1.0,
+      "sigma_nom": 1.2864,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8177,
+      "eps_nom_rdp": 0.995,
+      "mean_traj_sens_mult": 3.004,
+      "eps_eff_med_rdp": 18.6805,
+      "eps_eff_p90_rdp": 299.5282,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.5559,
+          "dev_acc": 0.7672,
+          "traj_sens_med": 0.2482,
+          "traj_sens_p90": 7.9617,
+          "traj_cos_vs_raw": 0.302
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.369,
+          "dev_acc": 0.8234
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.317,
+          "dev_acc": 0.8177,
+          "traj_sens_med": 0.207,
+          "traj_sens_p90": 8.7635,
+          "traj_cos_vs_raw": 0.2803
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.2482,
+          "sens_p90": 7.9617,
+          "sens_max": 9.4432,
+          "cos_vs_raw": 0.302,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.207,
+          "sens_p90": 8.7635,
+          "sens_max": 9.94,
+          "cos_vs_raw": 0.2803,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.86302,
+        "out_loss_drop_mean": -2.8293,
+        "loss_drop_gap": -0.03372,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 48,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 99,
+            "acc": 0.495,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 190,
+            "acc": 0.475,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 384,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 747,
+            "acc": 0.498,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1487,
+            "acc": 0.4957,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 374.22,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 545.1,
+      "total_runtime_s": 558.8
+    },
+    "sst2_base_LL_opacus_exact_eps1_s42": {
+      "run_id": "sst2_base_LL_opacus_exact_eps1_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 1.0,
+      "sigma_nom": 1.2864,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8899,
+      "eps_nom_rdp": 0.995,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 0.995,
+      "eps_eff_p90_rdp": 0.995,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4807,
+          "dev_acc": 0.8761,
+          "traj_sens_med": 0.0201,
+          "traj_sens_p90": 5.8335,
+          "traj_cos_vs_raw": 0.3864
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.161,
+          "dev_acc": 0.8842
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1193,
+          "dev_acc": 0.8899,
+          "traj_sens_med": 0.0132,
+          "traj_sens_p90": 0.2345,
+          "traj_cos_vs_raw": 0.3944
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0201,
+          "sens_p90": 5.8335,
+          "sens_max": 9.9755,
+          "cos_vs_raw": 0.3864,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0132,
+          "sens_p90": 0.2345,
+          "sens_max": 9.2225,
+          "cos_vs_raw": 0.3944,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.68366,
+        "out_loss_drop_mean": -1.74814,
+        "loss_drop_gap": 0.06448,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 53,
+            "acc": 0.53,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 106,
+            "acc": 0.53,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 204,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 413,
+            "acc": 0.5162,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 743,
+            "acc": 0.4953,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1521,
+            "acc": 0.507,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 293.6,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 694.8,
+      "total_runtime_s": 708.3
+    },
+    "sst2_base_LL_fastdp_eps8_s42": {
+      "run_id": "sst2_base_LL_fastdp_eps8_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 8.0,
+      "sigma_nom": 0.578,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8188,
+      "eps_nom_rdp": 7.939,
+      "mean_traj_sens_mult": 2.9624,
+      "eps_eff_med_rdp": 164.687,
+      "eps_eff_p90_rdp": 16557.7321,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4956,
+          "dev_acc": 0.7959,
+          "traj_sens_med": 0.1624,
+          "traj_sens_p90": 8.1624,
+          "traj_cos_vs_raw": 0.2723
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.2776,
+          "dev_acc": 0.8188
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.2185,
+          "dev_acc": 0.8188,
+          "traj_sens_med": 0.168,
+          "traj_sens_p90": 9.1534,
+          "traj_cos_vs_raw": 0.2679
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1624,
+          "sens_p90": 8.1624,
+          "sens_max": 9.8919,
+          "cos_vs_raw": 0.2723,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.168,
+          "sens_p90": 9.1534,
+          "sens_max": 9.9469,
+          "cos_vs_raw": 0.2679,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.33297,
+        "out_loss_drop_mean": -2.29714,
+        "loss_drop_gap": -0.03583,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 52,
+            "acc": 0.52,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 105,
+            "acc": 0.525,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 193,
+            "acc": 0.4825,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 384,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 742,
+            "acc": 0.4947,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1487,
+            "acc": 0.4957,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 374.18,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 545.2,
+      "total_runtime_s": 559.0
+    },
+    "sst2_base_LL_opacus_exact_eps8_s42": {
+      "run_id": "sst2_base_LL_opacus_exact_eps8_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 8.0,
+      "sigma_nom": 0.578,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8991,
+      "eps_nom_rdp": 7.939,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 7.939,
+      "eps_eff_p90_rdp": 7.939,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.363,
+          "dev_acc": 0.8899,
+          "traj_sens_med": 0.016,
+          "traj_sens_p90": 0.1509,
+          "traj_cos_vs_raw": 0.3755
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.0471,
+          "dev_acc": 0.8979
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.9885,
+          "dev_acc": 0.8991,
+          "traj_sens_med": 0.0085,
+          "traj_sens_p90": 0.0817,
+          "traj_cos_vs_raw": 0.3901
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.016,
+          "sens_p90": 0.1509,
+          "sens_max": 8.8636,
+          "cos_vs_raw": 0.3755,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0085,
+          "sens_p90": 0.0817,
+          "sens_max": 10.0687,
+          "cos_vs_raw": 0.3901,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.82734,
+        "out_loss_drop_mean": -1.9092,
+        "loss_drop_gap": 0.08186,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 56,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 113,
+            "acc": 0.565,
+            "eps_lb95": 0.015
+          },
+          {
+            "r": 400,
+            "v": 228,
+            "acc": 0.57,
+            "eps_lb95": 0.1098
+          },
+          {
+            "r": 800,
+            "v": 424,
+            "acc": 0.53,
+            "eps_lb95": 0.0006
+          },
+          {
+            "r": 1500,
+            "v": 751,
+            "acc": 0.5007,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1509,
+            "acc": 0.503,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.1098,
+        "max_r_eps_lb95": 0.1098
+      },
+      "throughput_ex_per_sec": 293.09,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 696.0,
+      "total_runtime_s": 710.6
+    },
+    "sst2_base_LL_fastdp_eps3_lr05x_s42": {
+      "run_id": "sst2_base_LL_fastdp_eps3_lr05x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8234,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 2.9299,
+      "eps_eff_med_rdp": 60.3949,
+      "eps_eff_p90_rdp": 4287.1179,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4632,
+          "dev_acc": 0.7913,
+          "traj_sens_med": 0.088,
+          "traj_sens_p90": 8.8496,
+          "traj_cos_vs_raw": 0.3145
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.2474,
+          "dev_acc": 0.8142
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1727,
+          "dev_acc": 0.8234,
+          "traj_sens_med": 0.1449,
+          "traj_sens_p90": 8.9706,
+          "traj_cos_vs_raw": 0.3036
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.088,
+          "sens_p90": 8.8496,
+          "sens_max": 9.826,
+          "cos_vs_raw": 0.3145,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1449,
+          "sens_p90": 8.9706,
+          "sens_max": 10.0758,
+          "cos_vs_raw": 0.3036,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.42858,
+        "out_loss_drop_mean": -1.3216,
+        "loss_drop_gap": -0.10699,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 41,
+            "acc": 0.41,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 86,
+            "acc": 0.43,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 189,
+            "acc": 0.4725,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 395,
+            "acc": 0.4938,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 732,
+            "acc": 0.488,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1475,
+            "acc": 0.4917,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 374.02,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 545.4,
+      "total_runtime_s": 559.2
+    },
+    "sst2_base_LL_opacus_exact_eps3_lr05x_s42": {
+      "run_id": "sst2_base_LL_opacus_exact_eps3_lr05x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8888,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.5132,
+          "dev_acc": 0.8784,
+          "traj_sens_med": 0.0169,
+          "traj_sens_p90": 5.535,
+          "traj_cos_vs_raw": 0.406
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1614,
+          "dev_acc": 0.883
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1143,
+          "dev_acc": 0.8888,
+          "traj_sens_med": 0.0109,
+          "traj_sens_p90": 1.9418,
+          "traj_cos_vs_raw": 0.4193
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0169,
+          "sens_p90": 5.535,
+          "sens_max": 10.2878,
+          "cos_vs_raw": 0.406,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0109,
+          "sens_p90": 1.9418,
+          "sens_max": 9.2489,
+          "cos_vs_raw": 0.4193,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.78857,
+        "out_loss_drop_mean": -1.88582,
+        "loss_drop_gap": 0.09725,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 53,
+            "acc": 0.53,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 100,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 195,
+            "acc": 0.4875,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 425,
+            "acc": 0.5312,
+            "eps_lb95": 0.0056
+          },
+          {
+            "r": 1500,
+            "v": 769,
+            "acc": 0.5127,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1507,
+            "acc": 0.5023,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0056
+      },
+      "throughput_ex_per_sec": 292.94,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 696.4,
+      "total_runtime_s": 710.6
+    },
+    "sst2_base_FF_opacus_exact_eps3_lr05x_s42": {
+      "run_id": "sst2_base_FF_opacus_exact_eps3_lr05x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0015,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8498,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4371,
+          "dev_acc": 0.8268,
+          "traj_sens_med": 0.0925,
+          "traj_sens_p90": 5.6208,
+          "traj_cos_vs_raw": 0.9999
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.2076,
+          "dev_acc": 0.8475
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.1405,
+          "dev_acc": 0.8498,
+          "traj_sens_med": 0.0647,
+          "traj_sens_p90": 5.3245,
+          "traj_cos_vs_raw": 1.0
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0925,
+          "sens_p90": 5.6208,
+          "sens_max": 7.4319,
+          "cos_vs_raw": 0.9999,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0647,
+          "sens_p90": 5.3245,
+          "sens_max": 7.2459,
+          "cos_vs_raw": 1.0,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.73667,
+        "out_loss_drop_mean": -1.78791,
+        "loss_drop_gap": 0.05124,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 47,
+            "acc": 0.47,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 100,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 208,
+            "acc": 0.52,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 410,
+            "acc": 0.5125,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 764,
+            "acc": 0.5093,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1511,
+            "acc": 0.5037,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 395.88,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 515.3,
+      "total_runtime_s": 529.6
+    },
+    "sst2_base_LL_fastdp_eps3_lr20x_s42": {
+      "run_id": "sst2_base_LL_fastdp_eps3_lr20x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.001,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.7489,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 3.296,
+      "eps_eff_med_rdp": 84.5466,
+      "eps_eff_p90_rdp": 2457.5419,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.6559,
+          "dev_acc": 0.7787,
+          "traj_sens_med": 0.4131,
+          "traj_sens_p90": 7.8907,
+          "traj_cos_vs_raw": 0.2538
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.5902,
+          "dev_acc": 0.7339
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.573,
+          "dev_acc": 0.7489,
+          "traj_sens_med": 0.918,
+          "traj_sens_p90": 7.4967,
+          "traj_cos_vs_raw": 0.1784
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.4131,
+          "sens_p90": 7.8907,
+          "sens_max": 9.1385,
+          "cos_vs_raw": 0.2538,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.918,
+          "sens_p90": 7.4967,
+          "sens_max": 8.937,
+          "cos_vs_raw": 0.1784,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.84341,
+        "out_loss_drop_mean": -1.70276,
+        "loss_drop_gap": -0.14065,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 49,
+            "acc": 0.49,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 99,
+            "acc": 0.495,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 198,
+            "acc": 0.495,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 387,
+            "acc": 0.4838,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 731,
+            "acc": 0.4873,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1503,
+            "acc": 0.501,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 374.56,
+      "peak_vram_gb": 7.49,
+      "train_runtime_s": 544.6,
+      "total_runtime_s": 558.5
+    },
+    "sst2_base_LL_opacus_exact_eps3_lr20x_s42": {
+      "run_id": "sst2_base_LL_opacus_exact_eps3_lr20x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.001,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8899,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.4658,
+          "dev_acc": 0.8727,
+          "traj_sens_med": 0.0189,
+          "traj_sens_p90": 1.0411,
+          "traj_cos_vs_raw": 0.3653
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1639,
+          "dev_acc": 0.8819
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0983,
+          "dev_acc": 0.8899,
+          "traj_sens_med": 0.0112,
+          "traj_sens_p90": 0.5341,
+          "traj_cos_vs_raw": 0.3514
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0189,
+          "sens_p90": 1.0411,
+          "sens_max": 10.1067,
+          "cos_vs_raw": 0.3653,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0112,
+          "sens_p90": 0.5341,
+          "sens_max": 10.0776,
+          "cos_vs_raw": 0.3514,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.18355,
+        "out_loss_drop_mean": -2.27152,
+        "loss_drop_gap": 0.08797,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 60,
+            "acc": 0.6,
+            "eps_lb95": 0.0467
+          },
+          {
+            "r": 200,
+            "v": 118,
+            "acc": 0.59,
+            "eps_lb95": 0.1158
+          },
+          {
+            "r": 400,
+            "v": 227,
+            "acc": 0.5675,
+            "eps_lb95": 0.0997
+          },
+          {
+            "r": 800,
+            "v": 434,
+            "acc": 0.5425,
+            "eps_lb95": 0.0507
+          },
+          {
+            "r": 1500,
+            "v": 753,
+            "acc": 0.502,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1513,
+            "acc": 0.5043,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0997,
+        "max_r_eps_lb95": 0.1158
+      },
+      "throughput_ex_per_sec": 293.52,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 695.0,
+      "total_runtime_s": 709.6
+    },
+    "sst2_base_FF_opacus_exact_eps3_lr20x_s42": {
+      "run_id": "sst2_base_FF_opacus_exact_eps3_lr20x_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.006,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8372,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.5341,
+          "dev_acc": 0.8085,
+          "traj_sens_med": 0.1203,
+          "traj_sens_p90": 4.8688,
+          "traj_cos_vs_raw": 0.9999
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.1825,
+          "dev_acc": 0.8314
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.0967,
+          "dev_acc": 0.8372,
+          "traj_sens_med": 0.0682,
+          "traj_sens_p90": 4.7338,
+          "traj_cos_vs_raw": 0.9918
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1203,
+          "sens_p90": 4.8688,
+          "sens_max": 6.7385,
+          "cos_vs_raw": 0.9999,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0682,
+          "sens_p90": 4.7338,
+          "sens_max": 7.0621,
+          "cos_vs_raw": 0.9918,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.02498,
+        "out_loss_drop_mean": -1.05641,
+        "loss_drop_gap": 0.03143,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 58,
+            "acc": 0.58,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 111,
+            "acc": 0.555,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 222,
+            "acc": 0.555,
+            "eps_lb95": 0.0494
+          },
+          {
+            "r": 800,
+            "v": 415,
+            "acc": 0.5188,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 768,
+            "acc": 0.512,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1505,
+            "acc": 0.5017,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0494,
+        "max_r_eps_lb95": 0.0494
+      },
+      "throughput_ex_per_sec": 395.28,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 516.1,
+      "total_runtime_s": 530.5
+    },
+    "sst2_base_LL_opacus_matched_spend_s42": {
+      "run_id": "sst2_base_LL_opacus_matched_spend_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.2753,
+      "sigma_override": 0.27530391564242057,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.9025,
+      "eps_nom_rdp": 65.55,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 65.55,
+      "eps_eff_p90_rdp": 65.55,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.3368,
+          "dev_acc": 0.8922,
+          "traj_sens_med": 0.0153,
+          "traj_sens_p90": 0.1956,
+          "traj_cos_vs_raw": 0.3822
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 0.9896,
+          "dev_acc": 0.8968
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.9128,
+          "dev_acc": 0.9025,
+          "traj_sens_med": 0.0068,
+          "traj_sens_p90": 0.0919,
+          "traj_cos_vs_raw": 0.3759
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 8.5569,
+          "sens_p90": 9.0475,
+          "sens_max": 9.2543,
+          "cos_vs_raw": 0.1602,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0153,
+          "sens_p90": 0.1956,
+          "sens_max": 8.7651,
+          "cos_vs_raw": 0.3822,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0068,
+          "sens_p90": 0.0919,
+          "sens_max": 9.4147,
+          "cos_vs_raw": 0.3759,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.02794,
+        "out_loss_drop_mean": -2.12246,
+        "loss_drop_gap": 0.09452,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 59,
+            "acc": 0.59,
+            "eps_lb95": 0.0064
+          },
+          {
+            "r": 200,
+            "v": 114,
+            "acc": 0.57,
+            "eps_lb95": 0.0351
+          },
+          {
+            "r": 400,
+            "v": 213,
+            "acc": 0.5325,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 426,
+            "acc": 0.5325,
+            "eps_lb95": 0.0106
+          },
+          {
+            "r": 1500,
+            "v": 774,
+            "acc": 0.516,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1511,
+            "acc": 0.5037,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0351
+      },
+      "throughput_ex_per_sec": 293.41,
+      "peak_vram_gb": 7.42,
+      "train_runtime_s": 695.3,
+      "total_runtime_s": 709.5
+    },
+    "sst2_base_FF_opacus_matched_spend_s42": {
+      "run_id": "sst2_base_FF_opacus_matched_spend_s42",
+      "task": "sst2",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.3718,
+      "sigma_override": 0.37180824527189443,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.003,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.7592,
+      "final_dev_acc": 0.8727,
+      "eps_nom_rdp": 28.852,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 28.852,
+      "eps_eff_p90_rdp": 28.852,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.3698,
+          "dev_acc": 0.8406,
+          "traj_sens_med": 0.0731,
+          "traj_sens_p90": 5.3869,
+          "traj_cos_vs_raw": 0.9999
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.0703,
+          "dev_acc": 0.8693
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 0.9822,
+          "dev_acc": 0.8727,
+          "traj_sens_med": 0.0391,
+          "traj_sens_p90": 5.1589,
+          "traj_cos_vs_raw": 1.0
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.7911,
+          "sens_p90": 6.1832,
+          "sens_max": 6.4349,
+          "cos_vs_raw": 0.9255,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0731,
+          "sens_p90": 5.3869,
+          "sens_max": 7.2548,
+          "cos_vs_raw": 0.9999,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0391,
+          "sens_p90": 5.1589,
+          "sens_max": 7.1678,
+          "cos_vs_raw": 1.0,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.28556,
+        "out_loss_drop_mean": -1.35113,
+        "loss_drop_gap": 0.06558,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 53,
+            "acc": 0.53,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 113,
+            "acc": 0.565,
+            "eps_lb95": 0.015
+          },
+          {
+            "r": 400,
+            "v": 226,
+            "acc": 0.565,
+            "eps_lb95": 0.0896
+          },
+          {
+            "r": 800,
+            "v": 431,
+            "acc": 0.5387,
+            "eps_lb95": 0.0356
+          },
+          {
+            "r": 1500,
+            "v": 758,
+            "acc": 0.5053,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1521,
+            "acc": 0.507,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0896,
+        "max_r_eps_lb95": 0.0896
+      },
+      "throughput_ex_per_sec": 394.98,
+      "peak_vram_gb": 9.67,
+      "train_runtime_s": 516.5,
+      "total_runtime_s": 531.3
+    },
+    "qnli_base_LL_fastdp_eps3_s42": {
+      "run_id": "qnli_base_LL_fastdp_eps3_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 2000,
+      "q": 0.018651,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.7765,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 6.0265,
+      "eps_eff_med_rdp": 350.7529,
+      "eps_eff_p90_rdp": 1612.7726,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 1.885,
+          "dev_acc": 0.7472,
+          "traj_sens_med": 6.772,
+          "traj_sens_p90": 8.2969,
+          "traj_cos_vs_raw": 0.1461
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.8153,
+          "dev_acc": 0.7706
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.7406,
+          "dev_acc": 0.7765,
+          "traj_sens_med": 3.7883,
+          "traj_sens_p90": 8.1214,
+          "traj_cos_vs_raw": 0.1782
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 6.772,
+          "sens_p90": 8.2969,
+          "sens_max": 8.9234,
+          "cos_vs_raw": 0.1461,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 3.7883,
+          "sens_p90": 8.1214,
+          "sens_max": 8.5521,
+          "cos_vs_raw": 0.1782,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -1.27882,
+        "out_loss_drop_mean": -1.24421,
+        "loss_drop_gap": -0.03461,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 51,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 98,
+            "acc": 0.49,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 198,
+            "acc": 0.495,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 397,
+            "acc": 0.4963,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 743,
+            "acc": 0.4953,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2463,
+            "acc": 0.4926,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 187.27,
+      "peak_vram_gb": 11.91,
+      "train_runtime_s": 1698.1,
+      "total_runtime_s": 1756.9
+    },
+    "qnli_base_LL_fastdp_eps3_s43": {
+      "run_id": "qnli_base_LL_fastdp_eps3_s43",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.663918064287446e-06,
+      "N": 107206,
+      "B": 2000,
+      "q": 0.018656,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 43,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.7725,
+      "eps_nom_rdp": 2.991,
+      "mean_traj_sens_mult": 5.3506,
+      "eps_eff_med_rdp": 242.7432,
+      "eps_eff_p90_rdp": 1364.7496,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 1.8315,
+          "dev_acc": 0.7593,
+          "traj_sens_med": 6.3719,
+          "traj_sens_p90": 7.9357,
+          "traj_cos_vs_raw": 0.1418
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.7782,
+          "dev_acc": 0.7679
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.7489,
+          "dev_acc": 0.7725,
+          "traj_sens_med": 2.1605,
+          "traj_sens_p90": 7.799,
+          "traj_cos_vs_raw": 0.1665
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 6.3719,
+          "sens_p90": 7.9357,
+          "sens_max": 8.4695,
+          "cos_vs_raw": 0.1418,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 2.1605,
+          "sens_p90": 7.799,
+          "sens_max": 8.0627,
+          "cos_vs_raw": 0.1665,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -2.44922,
+        "out_loss_drop_mean": -2.18889,
+        "loss_drop_gap": -0.26034,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 59,
+            "acc": 0.59,
+            "eps_lb95": 0.006
+          },
+          {
+            "r": 200,
+            "v": 109,
+            "acc": 0.545,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 185,
+            "acc": 0.4625,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 379,
+            "acc": 0.4738,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 741,
+            "acc": 0.494,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2417,
+            "acc": 0.4834,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.006
+      },
+      "throughput_ex_per_sec": 187.08,
+      "peak_vram_gb": 11.91,
+      "train_runtime_s": 1699.8,
+      "total_runtime_s": 1758.7
+    },
+    "qnli_base_LL_fastdp_eps3_s44": {
+      "run_id": "qnli_base_LL_fastdp_eps3_s44",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.663004653678644e-06,
+      "N": 107227,
+      "B": 2000,
+      "q": 0.018652,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 44,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.7571,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 4.4201,
+      "eps_eff_med_rdp": 169.3531,
+      "eps_eff_p90_rdp": 1182.0578,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 1.8966,
+          "dev_acc": 0.7287,
+          "traj_sens_med": 4.6959,
+          "traj_sens_p90": 7.8378,
+          "traj_cos_vs_raw": 0.152
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.8748,
+          "dev_acc": 0.7509
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.8715,
+          "dev_acc": 0.7571,
+          "traj_sens_med": 1.045,
+          "traj_sens_p90": 7.3221,
+          "traj_cos_vs_raw": 0.1727
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 4.6959,
+          "sens_p90": 7.8378,
+          "sens_max": 8.7257,
+          "cos_vs_raw": 0.152,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 1.045,
+          "sens_p90": 7.3221,
+          "sens_max": 8.1747,
+          "cos_vs_raw": 0.1727,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -1.7395,
+        "out_loss_drop_mean": -1.70699,
+        "loss_drop_gap": -0.0325,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 44,
+            "acc": 0.44,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 93,
+            "acc": 0.465,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 197,
+            "acc": 0.4925,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 399,
+            "acc": 0.4988,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 758,
+            "acc": 0.5053,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2488,
+            "acc": 0.4976,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 187.39,
+      "peak_vram_gb": 11.91,
+      "train_runtime_s": 1697.0,
+      "total_runtime_s": 1755.4
+    },
+    "qnli_base_LL_opacus_exact_eps3_s42": {
+      "run_id": "qnli_base_LL_opacus_exact_eps3_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 2000,
+      "q": 0.018651,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8534,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.99,
+      "eps_eff_p90_rdp": 2.99,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 2.071,
+          "dev_acc": 0.8365,
+          "traj_sens_med": 0.0628,
+          "traj_sens_p90": 6.7512,
+          "traj_cos_vs_raw": 0.3018
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.7548,
+          "dev_acc": 0.8541
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.6715,
+          "dev_acc": 0.8534,
+          "traj_sens_med": 0.0442,
+          "traj_sens_p90": 6.7,
+          "traj_cos_vs_raw": 0.3417
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0628,
+          "sens_p90": 6.7512,
+          "sens_max": 8.6523,
+          "cos_vs_raw": 0.3018,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0442,
+          "sens_p90": 6.7,
+          "sens_max": 8.6351,
+          "cos_vs_raw": 0.3417,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -2.63529,
+        "out_loss_drop_mean": -2.77597,
+        "loss_drop_gap": 0.14068,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 61,
+            "acc": 0.61,
+            "eps_lb95": 0.0869
+          },
+          {
+            "r": 200,
+            "v": 115,
+            "acc": 0.575,
+            "eps_lb95": 0.0551
+          },
+          {
+            "r": 400,
+            "v": 225,
+            "acc": 0.5625,
+            "eps_lb95": 0.0795
+          },
+          {
+            "r": 800,
+            "v": 417,
+            "acc": 0.5212,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 774,
+            "acc": 0.516,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2531,
+            "acc": 0.5062,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0795,
+        "max_r_eps_lb95": 0.0869
+      },
+      "throughput_ex_per_sec": 161.14,
+      "peak_vram_gb": 11.75,
+      "train_runtime_s": 1973.4,
+      "total_runtime_s": 2032.3
+    },
+    "qnli_base_LL_opacus_exact_eps3_s43": {
+      "run_id": "qnli_base_LL_opacus_exact_eps3_s43",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.663918064287446e-06,
+      "N": 107206,
+      "B": 2000,
+      "q": 0.018656,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 43,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8556,
+      "eps_nom_rdp": 2.991,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.991,
+      "eps_eff_p90_rdp": 2.991,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 2.1506,
+          "dev_acc": 0.8331,
+          "traj_sens_med": 0.0571,
+          "traj_sens_p90": 7.2118,
+          "traj_cos_vs_raw": 0.3225
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.7533,
+          "dev_acc": 0.8514
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.6626,
+          "dev_acc": 0.8556,
+          "traj_sens_med": 0.0633,
+          "traj_sens_p90": 6.9834,
+          "traj_cos_vs_raw": 0.3367
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0571,
+          "sens_p90": 7.2118,
+          "sens_max": 7.8378,
+          "cos_vs_raw": 0.3225,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0633,
+          "sens_p90": 6.9834,
+          "sens_max": 8.2085,
+          "cos_vs_raw": 0.3367,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -2.73603,
+        "out_loss_drop_mean": -3.02448,
+        "loss_drop_gap": 0.28845,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 48,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 102,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 212,
+            "acc": 0.53,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 437,
+            "acc": 0.5463,
+            "eps_lb95": 0.0657
+          },
+          {
+            "r": 1500,
+            "v": 795,
+            "acc": 0.53,
+            "eps_lb95": 0.0334
+          },
+          {
+            "r": 5000,
+            "v": 2607,
+            "acc": 0.5214,
+            "eps_lb95": 0.0386
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0657
+      },
+      "throughput_ex_per_sec": 161.16,
+      "peak_vram_gb": 11.75,
+      "train_runtime_s": 1973.1,
+      "total_runtime_s": 2035.8
+    },
+    "qnli_base_LL_opacus_exact_eps3_s44": {
+      "run_id": "qnli_base_LL_opacus_exact_eps3_s44",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.663004653678644e-06,
+      "N": 107227,
+      "B": 2000,
+      "q": 0.018652,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.0005,
+      "seed": 44,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8537,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.99,
+      "eps_eff_p90_rdp": 2.99,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 2.0494,
+          "dev_acc": 0.8299,
+          "traj_sens_med": 0.0545,
+          "traj_sens_p90": 6.9965,
+          "traj_cos_vs_raw": 0.351
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.7351,
+          "dev_acc": 0.8475
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.6589,
+          "dev_acc": 0.8537,
+          "traj_sens_med": 0.0406,
+          "traj_sens_p90": 6.7307,
+          "traj_cos_vs_raw": 0.3601
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0545,
+          "sens_p90": 6.9965,
+          "sens_max": 8.3704,
+          "cos_vs_raw": 0.351,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0406,
+          "sens_p90": 6.7307,
+          "sens_max": 8.2076,
+          "cos_vs_raw": 0.3601,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -2.31323,
+        "out_loss_drop_mean": -2.29372,
+        "loss_drop_gap": -0.01951,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 42,
+            "acc": 0.42,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 96,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 195,
+            "acc": 0.4875,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 398,
+            "acc": 0.4975,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 746,
+            "acc": 0.4973,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2472,
+            "acc": 0.4944,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 161.27,
+      "peak_vram_gb": 11.75,
+      "train_runtime_s": 1971.8,
+      "total_runtime_s": 2030.2
+    },
+    "qnli_base_FF_fastdp_eps3_s42": {
+      "run_id": "qnli_base_FF_fastdp_eps3_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 2000,
+      "q": 0.018651,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.003,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8318,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 2.0736,
+      "eps_eff_med_rdp": 21.9084,
+      "eps_eff_p90_rdp": 235.0936,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 1.3481,
+          "dev_acc": 0.8149,
+          "traj_sens_med": 0.579,
+          "traj_sens_p90": 5.2004,
+          "traj_cos_vs_raw": 0.9627
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.219,
+          "dev_acc": 0.8292
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.1684,
+          "dev_acc": 0.8318,
+          "traj_sens_med": 0.4958,
+          "traj_sens_p90": 5.0855,
+          "traj_cos_vs_raw": 0.9657
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.146,
+          "sens_p90": 5.5624,
+          "sens_max": 5.9241,
+          "cos_vs_raw": 0.9192,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.579,
+          "sens_p90": 5.2004,
+          "sens_max": 5.5145,
+          "cos_vs_raw": 0.9627,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.4958,
+          "sens_p90": 5.0855,
+          "sens_max": 5.3347,
+          "cos_vs_raw": 0.9657,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -0.31855,
+        "out_loss_drop_mean": -0.29293,
+        "loss_drop_gap": -0.02561,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 47,
+            "acc": 0.47,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 96,
+            "acc": 0.48,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 193,
+            "acc": 0.4825,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 378,
+            "acc": 0.4725,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 715,
+            "acc": 0.4767,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2525,
+            "acc": 0.505,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 192.76,
+      "peak_vram_gb": 14.58,
+      "train_runtime_s": 1649.7,
+      "total_runtime_s": 1709.2
+    },
+    "qnli_base_FF_opacus_exact_eps3_s42": {
+      "run_id": "qnli_base_FF_opacus_exact_eps3_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "FF",
+      "recipe": "bitfit_all_bias",
+      "clipping_style": "layer-wise",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8684,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 2000,
+      "q": 0.018651,
+      "epochs": 3,
+      "steps": 159,
+      "lr": 0.003,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8153,
+      "eps_nom_rdp": 2.99,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.99,
+      "eps_eff_p90_rdp": 2.99,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 53,
+          "train_loss": 1.7259,
+          "dev_acc": 0.8007,
+          "traj_sens_med": 0.2192,
+          "traj_sens_p90": 5.3398,
+          "traj_cos_vs_raw": 0.9648
+        },
+        {
+          "epoch": 2,
+          "global_step": 106,
+          "train_loss": 1.5863,
+          "dev_acc": 0.8135
+        },
+        {
+          "epoch": 3,
+          "global_step": 159,
+          "train_loss": 1.5272,
+          "dev_acc": 0.8153,
+          "traj_sens_med": 0.1742,
+          "traj_sens_p90": 5.2308,
+          "traj_cos_vs_raw": 0.9666
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 5.146,
+          "sens_p90": 5.5624,
+          "sens_max": 5.9241,
+          "cos_vs_raw": 0.9192,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.2192,
+          "sens_p90": 5.3398,
+          "sens_max": 5.6759,
+          "cos_vs_raw": 0.9648,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.1742,
+          "sens_p90": 5.2308,
+          "sens_max": 5.6806,
+          "cos_vs_raw": 0.9666,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -1.38077,
+        "out_loss_drop_mean": -1.43088,
+        "loss_drop_gap": 0.05011,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 58,
+            "acc": 0.58,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 112,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 217,
+            "acc": 0.5425,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 408,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 754,
+            "acc": 0.5027,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2533,
+            "acc": 0.5066,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 195.88,
+      "peak_vram_gb": 15.4,
+      "train_runtime_s": 1623.4,
+      "total_runtime_s": 1682.6
+    },
+    "qnli_b256_LL_fastdp_eps3_B256_s42": {
+      "run_id": "qnli_b256_LL_fastdp_eps3_B256_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.6532,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 256,
+      "q": 0.002387,
+      "epochs": 3,
+      "steps": 1254,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.7661,
+      "eps_nom_rdp": 2.989,
+      "mean_traj_sens_mult": 5.4409,
+      "eps_eff_med_rdp": 810.6183,
+      "eps_eff_p90_rdp": 32244.6854,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 418,
+          "train_loss": 1.7126,
+          "dev_acc": 0.7587,
+          "traj_sens_med": 6.6233,
+          "traj_sens_p90": 8.4608,
+          "traj_cos_vs_raw": 0.1843
+        },
+        {
+          "epoch": 2,
+          "global_step": 836,
+          "train_loss": 1.7751,
+          "dev_acc": 0.76
+        },
+        {
+          "epoch": 3,
+          "global_step": 1254,
+          "train_loss": 1.7409,
+          "dev_acc": 0.7661,
+          "traj_sens_med": 2.1801,
+          "traj_sens_p90": 8.7659,
+          "traj_cos_vs_raw": 0.1917
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 6.6233,
+          "sens_p90": 8.4608,
+          "sens_max": 8.8548,
+          "cos_vs_raw": 0.1843,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 2.1801,
+          "sens_p90": 8.7659,
+          "sens_max": 9.0422,
+          "cos_vs_raw": 0.1917,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -1.14,
+        "out_loss_drop_mean": -1.23939,
+        "loss_drop_gap": 0.09939,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 66,
+            "acc": 0.66,
+            "eps_lb95": 0.2933
+          },
+          {
+            "r": 200,
+            "v": 119,
+            "acc": 0.595,
+            "eps_lb95": 0.1359
+          },
+          {
+            "r": 400,
+            "v": 218,
+            "acc": 0.545,
+            "eps_lb95": 0.0092
+          },
+          {
+            "r": 800,
+            "v": 400,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 758,
+            "acc": 0.5053,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2517,
+            "acc": 0.5034,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0092,
+        "max_r_eps_lb95": 0.2933
+      },
+      "throughput_ex_per_sec": 181.46,
+      "peak_vram_gb": 7.67,
+      "train_runtime_s": 1769.2,
+      "total_runtime_s": 1828.5
+    },
+    "qnli_b256_LL_opacus_exact_eps3_B256_s42": {
+      "run_id": "qnli_b256_LL_opacus_exact_eps3_B256_s42",
+      "task": "qnli",
+      "model": "albert/albert-base-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.6532,
+      "sigma_override": null,
+      "delta": 4.662874195654201e-06,
+      "N": 107230,
+      "B": 256,
+      "q": 0.002387,
+      "epochs": 3,
+      "steps": 1254,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 128,
+      "init_dev_acc": 0.5008,
+      "final_dev_acc": 0.8495,
+      "eps_nom_rdp": 2.989,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.989,
+      "eps_eff_p90_rdp": 2.989,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 418,
+          "train_loss": 1.9897,
+          "dev_acc": 0.8301,
+          "traj_sens_med": 0.083,
+          "traj_sens_p90": 6.7575,
+          "traj_cos_vs_raw": 0.3232
+        },
+        {
+          "epoch": 2,
+          "global_step": 836,
+          "train_loss": 1.7977,
+          "dev_acc": 0.844
+        },
+        {
+          "epoch": 3,
+          "global_step": 1254,
+          "train_loss": 1.7603,
+          "dev_acc": 0.8495,
+          "traj_sens_med": 0.0715,
+          "traj_sens_p90": 6.6595,
+          "traj_cos_vs_raw": 0.3284
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 7.5193,
+          "sens_p90": 8.0113,
+          "sens_max": 8.7443,
+          "cos_vs_raw": 0.1411,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.083,
+          "sens_p90": 6.7575,
+          "sens_max": 8.2028,
+          "cos_vs_raw": 0.3232,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0715,
+          "sens_p90": 6.6595,
+          "sens_max": 8.1588,
+          "cos_vs_raw": 0.3284,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 5000,
+        "in_loss_drop_mean": -2.1345,
+        "out_loss_drop_mean": -2.28294,
+        "loss_drop_gap": 0.14844,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 56,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 107,
+            "acc": 0.535,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 201,
+            "acc": 0.5025,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 413,
+            "acc": 0.5162,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 778,
+            "acc": 0.5187,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 5000,
+            "v": 2529,
+            "acc": 0.5058,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 156.06,
+      "peak_vram_gb": 7.57,
+      "train_runtime_s": 2057.1,
+      "total_runtime_s": 2115.5
+    },
+    "sst2_large_LL_fastdp_eps3_s42": {
+      "run_id": "sst2_large_LL_fastdp_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-large-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.8119,
+      "final_dev_acc": 0.5275,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 6.6995,
+      "eps_eff_med_rdp": 740.2862,
+      "eps_eff_p90_rdp": 1728.716,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 2.2234,
+          "dev_acc": 0.5057,
+          "traj_sens_med": 5.2983,
+          "traj_sens_p90": 6.2149,
+          "traj_cos_vs_raw": 0.0695
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 2.4183,
+          "dev_acc": 0.5275
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 2.1136,
+          "dev_acc": 0.5275,
+          "traj_sens_med": 5.3762,
+          "traj_sens_p90": 5.9758,
+          "traj_cos_vs_raw": 0.0719
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 9.4239,
+          "sens_p90": 10.9164,
+          "sens_max": 13.615,
+          "cos_vs_raw": 0.1111,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 5.2983,
+          "sens_p90": 6.2149,
+          "sens_max": 7.1859,
+          "cos_vs_raw": 0.0695,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 5.3762,
+          "sens_p90": 5.9758,
+          "sens_max": 6.3961,
+          "cos_vs_raw": 0.0719,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -1.19614,
+        "out_loss_drop_mean": -1.07959,
+        "loss_drop_gap": -0.11655,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 43,
+            "acc": 0.43,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 85,
+            "acc": 0.425,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 182,
+            "acc": 0.455,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 362,
+            "acc": 0.4525,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 711,
+            "acc": 0.474,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1445,
+            "acc": 0.4817,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 119.48,
+      "peak_vram_gb": 7.38,
+      "train_runtime_s": 1707.4,
+      "total_runtime_s": 1741.8
+    },
+    "sst2_large_LL_fastdp_eps3_s43": {
+      "run_id": "sst2_large_LL_fastdp_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-large-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "fastdp",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.8119,
+      "final_dev_acc": 0.5172,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 6.7,
+      "eps_eff_med_rdp": 740.6103,
+      "eps_eff_p90_rdp": 1949.4657,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 2.2001,
+          "dev_acc": 0.5161,
+          "traj_sens_med": 5.328,
+          "traj_sens_p90": 6.2904,
+          "traj_cos_vs_raw": 0.0741
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 2.3784,
+          "dev_acc": 0.5218
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 2.2816,
+          "dev_acc": 0.5172,
+          "traj_sens_med": 5.3482,
+          "traj_sens_p90": 6.3426,
+          "traj_cos_vs_raw": 0.0734
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 9.4239,
+          "sens_p90": 10.9164,
+          "sens_max": 13.615,
+          "cos_vs_raw": 0.1111,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 5.328,
+          "sens_p90": 6.2904,
+          "sens_max": 6.8003,
+          "cos_vs_raw": 0.0741,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 5.3482,
+          "sens_p90": 6.3426,
+          "sens_max": 7.3263,
+          "cos_vs_raw": 0.0734,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -0.75216,
+        "out_loss_drop_mean": -0.7347,
+        "loss_drop_gap": -0.01747,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 56,
+            "acc": 0.56,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 101,
+            "acc": 0.505,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 197,
+            "acc": 0.4925,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 392,
+            "acc": 0.49,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 729,
+            "acc": 0.486,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1488,
+            "acc": 0.496,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 119.37,
+      "peak_vram_gb": 7.38,
+      "train_runtime_s": 1709.0,
+      "total_runtime_s": 1743.3
+    },
+    "sst2_large_LL_opacus_exact_eps3_s42": {
+      "run_id": "sst2_large_LL_opacus_exact_eps3_s42",
+      "task": "sst2",
+      "model": "albert/albert-large-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265963321417153e-06,
+      "N": 68814,
+      "B": 1000,
+      "q": 0.014532,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 42,
+      "max_length": 64,
+      "init_dev_acc": 0.8119,
+      "final_dev_acc": 0.8979,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.6044,
+          "dev_acc": 0.8865,
+          "traj_sens_med": 0.0154,
+          "traj_sens_p90": 3.284,
+          "traj_cos_vs_raw": 0.1868
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.2689,
+          "dev_acc": 0.8968
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.185,
+          "dev_acc": 0.8979,
+          "traj_sens_med": 0.0064,
+          "traj_sens_p90": 0.0933,
+          "traj_cos_vs_raw": 0.2117
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 9.4239,
+          "sens_p90": 10.9164,
+          "sens_max": 13.615,
+          "cos_vs_raw": 0.1111,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0154,
+          "sens_p90": 3.284,
+          "sens_max": 8.5464,
+          "cos_vs_raw": 0.1868,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0064,
+          "sens_p90": 0.0933,
+          "sens_max": 9.1421,
+          "cos_vs_raw": 0.2117,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -2.75755,
+        "out_loss_drop_mean": -2.82512,
+        "loss_drop_gap": 0.06757,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 50,
+            "acc": 0.5,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 101,
+            "acc": 0.505,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 206,
+            "acc": 0.515,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 414,
+            "acc": 0.5175,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 762,
+            "acc": 0.508,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 3000,
+            "v": 1533,
+            "acc": 0.511,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0
+      },
+      "throughput_ex_per_sec": 91.65,
+      "peak_vram_gb": 7.71,
+      "train_runtime_s": 2225.8,
+      "total_runtime_s": 2259.6
+    },
+    "sst2_large_LL_opacus_exact_eps3_s43": {
+      "run_id": "sst2_large_LL_opacus_exact_eps3_s43",
+      "task": "sst2",
+      "model": "albert/albert-large-v2",
+      "architecture": "PromptAlbertForMaskedLM",
+      "cell": "LL",
+      "recipe": "attn_only",
+      "clipping_style": "all-layer",
+      "clipping_fn": "automatic",
+      "engine": "opacus_exact",
+      "target_eps": 3.0,
+      "sigma_nom": 0.8198,
+      "sigma_override": null,
+      "delta": 7.265646569888254e-06,
+      "N": 68817,
+      "B": 1000,
+      "q": 0.014531,
+      "epochs": 3,
+      "steps": 204,
+      "lr": 0.00025,
+      "seed": 43,
+      "max_length": 64,
+      "init_dev_acc": 0.8119,
+      "final_dev_acc": 0.8911,
+      "eps_nom_rdp": 2.986,
+      "mean_traj_sens_mult": 1.0,
+      "eps_eff_med_rdp": 2.986,
+      "eps_eff_p90_rdp": 2.986,
+      "epoch_metrics": [
+        {
+          "epoch": 1,
+          "global_step": 68,
+          "train_loss": 1.6198,
+          "dev_acc": 0.8865,
+          "traj_sens_med": 0.0125,
+          "traj_sens_p90": 3.9899,
+          "traj_cos_vs_raw": 0.2038
+        },
+        {
+          "epoch": 2,
+          "global_step": 136,
+          "train_loss": 1.334,
+          "dev_acc": 0.8899
+        },
+        {
+          "epoch": 3,
+          "global_step": 204,
+          "train_loss": 1.2415,
+          "dev_acc": 0.8911,
+          "traj_sens_med": 0.0044,
+          "traj_sens_p90": 0.1914,
+          "traj_cos_vs_raw": 0.1708
+        }
+      ],
+      "trajectory_probes": [
+        {
+          "n_probe": 64,
+          "sens_med": 9.4239,
+          "sens_p90": 10.9164,
+          "sens_max": 13.615,
+          "cos_vs_raw": 0.1111,
+          "stage": "init_step0"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0125,
+          "sens_p90": 3.9899,
+          "sens_max": 12.067,
+          "cos_vs_raw": 0.2038,
+          "stage": "epoch_1"
+        },
+        {
+          "n_probe": 64,
+          "sens_med": 0.0044,
+          "sens_p90": 0.1914,
+          "sens_max": 17.4091,
+          "cos_vs_raw": 0.1708,
+          "stage": "epoch_3"
+        }
+      ],
+      "canary_audit": {
+        "m_canaries": 3000,
+        "in_loss_drop_mean": -3.17858,
+        "out_loss_drop_mean": -3.26178,
+        "loss_drop_gap": 0.0832,
+        "by_r": [
+          {
+            "r": 100,
+            "v": 42,
+            "acc": 0.42,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 200,
+            "v": 97,
+            "acc": 0.485,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 400,
+            "v": 208,
+            "acc": 0.52,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 800,
+            "v": 408,
+            "acc": 0.51,
+            "eps_lb95": 0.0
+          },
+          {
+            "r": 1500,
+            "v": 786,
+            "acc": 0.524,
+            "eps_lb95": 0.0094
+          },
+          {
+            "r": 3000,
+            "v": 1520,
+            "acc": 0.5067,
+            "eps_lb95": 0.0
+          }
+        ],
+        "prereg_r400_eps_lb95": 0.0,
+        "max_r_eps_lb95": 0.0094
+      },
+      "throughput_ex_per_sec": 91.97,
+      "peak_vram_gb": 7.71,
+      "train_runtime_s": 2218.0,
+      "total_runtime_s": 2253.1
+    }
+  }
+}

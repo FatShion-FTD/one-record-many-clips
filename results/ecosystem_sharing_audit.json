@@ -1,0 +1,931 @@
+{
+  "runtime_s": 124.1,
+  "rows": [
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 272,
+      "C_eff": 0.05,
+      "raw_norm_mean": 19.8005,
+      "sens_over_C_median": 1.0473,
+      "sens_over_C_p90": 1.055,
+      "sens_over_C_max": 1.0554,
+      "sens_over_C_min": 1.0299,
+      "rel_grad_err_mean": 0.227009,
+      "eps3_from_median": {
+        "sigma_eff": 0.83582,
+        "rdp_eps": 4.0,
+        "rdp_alpha": 4.3,
+        "prv_eps": 3.36
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.82948,
+        "rdp_eps": 4.07,
+        "rdp_alpha": 4.3,
+        "prv_eps": 3.42
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 0.05,
+      "raw_norm_mean": 5.7192,
+      "sens_over_C_median": 3.9851,
+      "sens_over_C_p90": 4.6916,
+      "sens_over_C_max": 5.1586,
+      "sens_over_C_min": 3.0509,
+      "rel_grad_err_mean": 3.321568,
+      "eps3_from_median": {
+        "sigma_eff": 0.21967,
+        "rdp_eps": 144.69,
+        "rdp_alpha": 1.2,
+        "prv_eps": 120.15
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.1697,
+        "rdp_eps": 252.34,
+        "rdp_alpha": 1.1,
+        "prv_eps": 222.53
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (AUTO-S)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 1.0,
+      "raw_norm_mean": 5.7192,
+      "sens_over_C_median": 3.9582,
+      "sens_over_C_p90": 4.6541,
+      "sens_over_C_max": 5.12,
+      "sens_over_C_min": 3.0353,
+      "rel_grad_err_mean": 3.296321,
+      "eps3_from_median": {
+        "sigma_eff": 0.22116,
+        "rdp_eps": 141.25,
+        "rdp_alpha": 1.2,
+        "prv_eps": 118.15
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.17098,
+        "rdp_eps": 247.41,
+        "rdp_alpha": 1.1,
+        "prv_eps": 218.7
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:ValueError",
+      "error": "Model type <class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'> is not supported. Please file an issue if you want this model to be added.\nCurrently supported transformers are: (<class 'transformers.models"
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "CRASH:OutOfMemoryError",
+      "error": "CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 23.58 GiB of which 11.94 MiB is free. Including non-PyTorch memory, this process has 23.55 GiB memory in use. Of the allocated memory 23.00 G"
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 0.05,
+      "raw_norm_mean": 13.7387,
+      "sens_over_C_median": 4.0993,
+      "sens_over_C_p90": 6.8176,
+      "sens_over_C_max": 7.398,
+      "sens_over_C_min": 1.8618,
+      "rel_grad_err_mean": 4.418507,
+      "eps3_from_median": {
+        "sigma_eff": 0.21355,
+        "rdp_eps": 160.81,
+        "rdp_alpha": 1.2,
+        "prv_eps": 128.8
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.11833,
+        "rdp_eps": 566.19,
+        "rdp_alpha": 1.05,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:ValueError",
+      "error": "Model type <class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'> is not supported. Please file an issue if you want this model to be added.\nCurrently supported transformers are: (<class 'transformers.models"
+    },
+    {
+      "topology": "Topo1",
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 290,
+      "C_eff": 0.05,
+      "raw_norm_mean": 111.2969,
+      "sens_over_C_median": 1.0391,
+      "sens_over_C_p90": 1.0591,
+      "sens_over_C_max": 1.0788,
+      "sens_over_C_min": 1.0116,
+      "rel_grad_err_mean": 0.055323,
+      "eps3_from_median": {
+        "sigma_eff": 0.84244,
+        "rdp_eps": 3.92,
+        "rdp_alpha": 4.4,
+        "prv_eps": 3.29
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.81145,
+        "rdp_eps": 4.31,
+        "rdp_alpha": 4.1,
+        "prv_eps": 3.62
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 0.05,
+      "raw_norm_mean": 37.086,
+      "sens_over_C_median": 2.4566,
+      "sens_over_C_p90": 3.7595,
+      "sens_over_C_max": 4.6603,
+      "sens_over_C_min": 1.1523,
+      "rel_grad_err_mean": 2.132224,
+      "eps3_from_median": {
+        "sigma_eff": 0.35635,
+        "rdp_eps": 39.64,
+        "rdp_alpha": 1.5,
+        "prv_eps": 34.04
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.18784,
+        "rdp_eps": 199.73,
+        "rdp_alpha": 1.1,
+        "prv_eps": 175.46
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (AUTO-S)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 1.0,
+      "raw_norm_mean": 37.086,
+      "sens_over_C_median": 2.4548,
+      "sens_over_C_p90": 3.7552,
+      "sens_over_C_max": 4.6539,
+      "sens_over_C_min": 1.152,
+      "rel_grad_err_mean": 2.129483,
+      "eps3_from_median": {
+        "sigma_eff": 0.35661,
+        "rdp_eps": 39.55,
+        "rdp_alpha": 1.5,
+        "prv_eps": 33.97
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.1881,
+        "rdp_eps": 199.18,
+        "rdp_alpha": 1.1,
+        "prv_eps": 174.89
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:ValueError",
+      "error": "Model type <class 'transformers.models.qwen2.modeling_qwen2.Qwen2ForCausalLM'> is not supported. Please file an issue if you want this model to be added.\nCurrently supported transformers are: (<class 'transformers.models"
+    },
+    {
+      "topology": "Topo1",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "CRASH:RuntimeError",
+      "error": "stack expects each tensor to be equal size, but got [1] at entry 0 and [64] at entry 13"
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 0.05,
+      "raw_norm_mean": 4.9878,
+      "sens_over_C_median": 1.2365,
+      "sens_over_C_p90": 1.4169,
+      "sens_over_C_max": 1.4887,
+      "sens_over_C_min": 1.0681,
+      "rel_grad_err_mean": 0.27686,
+      "eps3_from_median": {
+        "sigma_eff": 0.70795,
+        "rdp_eps": 6.14,
+        "rdp_alpha": 3.2,
+        "prv_eps": 5.18
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.58802,
+        "rdp_eps": 10.1,
+        "rdp_alpha": 2.4,
+        "prv_eps": 8.58
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "default_swap_bug",
+      "library": "fastDP 2.0 (default)",
+      "status": "CRASH:TypeError",
+      "error": "swap_opt_model_forward.<locals>.opt_decoder_layer_forward() got an unexpected keyword argument 'position_ids'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:TypeError",
+      "error": "swap_opt_model_forward.<locals>.opt_decoder_layer_forward() got an unexpected keyword argument 'position_ids'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "facebook/opt-125m",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 148,
+      "C_eff": 0.05,
+      "raw_norm_mean": 32.1437,
+      "sens_over_C_median": 3.1072,
+      "sens_over_C_p90": 5.1788,
+      "sens_over_C_max": 5.7497,
+      "sens_over_C_min": 1.6038,
+      "rel_grad_err_mean": 2.854488,
+      "eps3_from_median": {
+        "sigma_eff": 0.28173,
+        "rdp_eps": 78.23,
+        "rdp_alpha": 1.2,
+        "prv_eps": 63.76
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.15225,
+        "rdp_eps": 349.58,
+        "rdp_alpha": 1.05,
+        "prv_eps": 284.98
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 0.05,
+      "raw_norm_mean": 30.6344,
+      "sens_over_C_median": 36.8077,
+      "sens_over_C_p90": 67.8122,
+      "sens_over_C_max": 71.6505,
+      "sens_over_C_min": 17.9934,
+      "rel_grad_err_mean": 47.099819,
+      "eps3_from_median": {
+        "sigma_eff": 0.02378,
+        "rdp_eps": 84848.37,
+        "rdp_alpha": 1.01,
+        "prv_eps": null
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.01222,
+        "rdp_eps": 483215.46,
+        "rdp_alpha": 1.01,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "default_swap_bug",
+      "library": "fastDP 2.0 (default)",
+      "status": "CRASH:TypeError",
+      "error": "swap_gpt2_model_forward.<locals>.new_forward() got an unexpected keyword argument 'cache_position'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (AUTO-S)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 1,
+      "C_eff": 1.0,
+      "raw_norm_mean": 30.6344,
+      "sens_over_C_median": 36.3072,
+      "sens_over_C_p90": 66.4644,
+      "sens_over_C_max": 70.0913,
+      "sens_over_C_min": 17.8814,
+      "rel_grad_err_mean": 46.295212,
+      "eps3_from_median": {
+        "sigma_eff": 0.02411,
+        "rdp_eps": 81013.21,
+        "rdp_alpha": 1.01,
+        "prv_eps": null
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.01249,
+        "rdp_eps": 459912.38,
+        "rdp_alpha": 1.01,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:TypeError",
+      "error": "swap_gpt2_model_forward.<locals>.new_forward() got an unexpected keyword argument 'cache_position'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "gpt2",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "CRASH:RuntimeError",
+      "error": "stack expects each tensor to be equal size, but got [1] at entry 0 and [32] at entry 5"
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "tied_emb_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "CRASH:TypeError",
+      "error": "'NoneType' object is not subscriptable"
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "default_swap_bug",
+      "library": "fastDP 2.0 (default)",
+      "status": "CRASH:TypeError",
+      "error": "swap_t5_model_forward.<locals>.new_forward() got an unexpected keyword argument 'cache_position'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "tied_emb_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "SILENT_CORRUPT_GRAD",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.46091
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "tied_emb_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:TypeError",
+      "error": "swap_t5_model_forward.<locals>.new_forward() got an unexpected keyword argument 'cache_position'"
+    },
+    {
+      "topology": "Topo1",
+      "model": "google-t5/t5-small",
+      "setup": "tied_emb_only",
+      "library": "ExactDPTiedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "n_tied_embeds": 1,
+      "n_tied_heads": 1,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 28,
+      "C_eff": 0.05,
+      "raw_norm_mean": 118.6276,
+      "sens_over_C_median": 1.3744,
+      "sens_over_C_p90": 1.4183,
+      "sens_over_C_max": 1.4449,
+      "sens_over_C_min": 1.2969,
+      "rel_grad_err_mean": 0.635951,
+      "eps3_from_median": {
+        "sigma_eff": 0.63692,
+        "rdp_eps": 8.14,
+        "rdp_alpha": 2.7,
+        "prv_eps": 6.9
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.60585,
+        "rdp_eps": 9.32,
+        "rdp_alpha": 2.6,
+        "prv_eps": 7.9
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "bitfit_bias",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 8,
+      "C_eff": 0.05,
+      "raw_norm_mean": 3.5288,
+      "sens_over_C_median": 2.8498,
+      "sens_over_C_p90": 3.0146,
+      "sens_over_C_max": 3.0569,
+      "sens_over_C_min": 2.3391,
+      "rel_grad_err_mean": 2.136981,
+      "eps3_from_median": {
+        "sigma_eff": 0.30718,
+        "rdp_eps": 58.35,
+        "rdp_alpha": 1.35,
+        "prv_eps": 50.74
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.28637,
+        "rdp_eps": 74.45,
+        "rdp_alpha": 1.35,
+        "prv_eps": 61.09
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "core_linear_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 4,
+      "C_eff": 0.05,
+      "raw_norm_mean": 15.5808,
+      "sens_over_C_median": 1.9932,
+      "sens_over_C_p90": 2.5126,
+      "sens_over_C_max": 2.5899,
+      "sens_over_C_min": 1.628,
+      "rel_grad_err_mean": 1.976685,
+      "eps3_from_median": {
+        "sigma_eff": 0.4392,
+        "rdp_eps": 22.28,
+        "rdp_alpha": 1.75,
+        "prv_eps": 19.19
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.33801,
+        "rdp_eps": 45.98,
+        "rdp_alpha": 1.35,
+        "prv_eps": 39.27
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "core_linear_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "core_linear_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "core_linear_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:ValueError",
+      "error": "Model type <class 'transformers.models.albert.modeling_albert.AlbertForMaskedLM'> is not supported. Please file an issue if you want this model to be added.\nCurrently supported transformers are: (<class 'transformers.mod"
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-base-v2",
+      "setup": "core_linear_only",
+      "library": "ExactDPLoopedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "full_ft",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_CORRUPT_GRAD",
+      "n_samples": 16,
+      "n_active_params": 28,
+      "C_eff": 0.05,
+      "raw_norm_mean": 8732.8197,
+      "sens_over_C_median": 1.0001,
+      "sens_over_C_p90": 1.0003,
+      "sens_over_C_max": 1.0005,
+      "sens_over_C_min": 1.0,
+      "rel_grad_err_mean": 1.32968,
+      "eps3_from_median": {
+        "sigma_eff": 0.8754,
+        "rdp_eps": 3.0,
+        "prv_eps": 3.0
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.8754,
+        "rdp_eps": 3.0,
+        "prv_eps": 3.0
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "bitfit_bias",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 8,
+      "C_eff": 0.05,
+      "raw_norm_mean": 1003.3064,
+      "sens_over_C_median": 6.5648,
+      "sens_over_C_p90": 8.3542,
+      "sens_over_C_max": 9.682,
+      "sens_over_C_min": 5.4976,
+      "rel_grad_err_mean": 6.641749,
+      "eps3_from_median": {
+        "sigma_eff": 0.13335,
+        "rdp_eps": 432.01,
+        "rdp_alpha": 1.05,
+        "prv_eps": null
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.09042,
+        "rdp_eps": 1012.26,
+        "rdp_alpha": 1.02,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "core_linear_only",
+      "library": "fastDP 2.0 (Abadi)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 4,
+      "C_eff": 0.05,
+      "raw_norm_mean": 4187.985,
+      "sens_over_C_median": 5.3689,
+      "sens_over_C_p90": 7.1546,
+      "sens_over_C_max": 7.5852,
+      "sens_over_C_min": 4.7179,
+      "rel_grad_err_mean": 5.753936,
+      "eps3_from_median": {
+        "sigma_eff": 0.16305,
+        "rdp_eps": 282.23,
+        "rdp_alpha": 1.1,
+        "prv_eps": 243.93
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.11541,
+        "rdp_eps": 606.26,
+        "rdp_alpha": 1.05,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "core_linear_only",
+      "library": "Opacus 1.6 (ghost)",
+      "status": "REFUSED:NotImplementedError",
+      "error": "Parameter tying is not supported with Ghost Clipping"
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "core_linear_only",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "core_linear_only",
+      "library": "private-trans 0.2.3",
+      "status": "REFUSED:ValueError",
+      "error": "Model type <class 'transformers.models.albert.modeling_albert.AlbertForMaskedLM'> is not supported. Please file an issue if you want this model to be added.\nCurrently supported transformers are: (<class 'transformers.mod"
+    },
+    {
+      "topology": "Topo2",
+      "model": "albert/albert-large-v2",
+      "setup": "core_linear_only",
+      "library": "ExactDPLoopedGhost",
+      "status": "EXACT",
+      "n_samples": 4,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 1e-06
+    },
+    {
+      "topology": "Topo3",
+      "model": "ouro-1.4b_R4",
+      "setup": "core_lora_biasTrue",
+      "library": "fastDP 2.0 (AUTO-S)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 192,
+      "C_eff": 1.0,
+      "raw_norm_mean": 3.7733,
+      "sens_over_C_median": 2.7472,
+      "sens_over_C_p90": 2.8275,
+      "sens_over_C_max": 2.875,
+      "sens_over_C_min": 2.1556,
+      "rel_grad_err_mean": 1.946975,
+      "eps3_from_median": {
+        "sigma_eff": 0.31865,
+        "rdp_eps": 52.64,
+        "rdp_alpha": 1.35,
+        "prv_eps": 46.02
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.30448,
+        "rdp_eps": 59.95,
+        "rdp_alpha": 1.35,
+        "prv_eps": 51.95
+      }
+    },
+    {
+      "topology": "Topo3",
+      "model": "ouro-1.4b_R4",
+      "setup": "core_lora_biasTrue",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo3",
+      "model": "ouro-1.4b_R4",
+      "setup": "core_lora_biasTrue",
+      "library": "ExactDPLoopedGhost",
+      "status": "EXACT",
+      "n_samples": 16,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    },
+    {
+      "topology": "Topo3",
+      "model": "parcae-1.3b_R8",
+      "setup": "core_lora_biasTrue",
+      "library": "fastDP 2.0 (AUTO-S)",
+      "status": "SILENT_SENSITIVITY_VIOLATION",
+      "n_samples": 16,
+      "n_active_params": 64,
+      "C_eff": 1.0,
+      "raw_norm_mean": 5.4801,
+      "sens_over_C_median": 5.7687,
+      "sens_over_C_p90": 6.3347,
+      "sens_over_C_max": 6.5817,
+      "sens_over_C_min": 4.7001,
+      "rel_grad_err_mean": 4.851349,
+      "eps3_from_median": {
+        "sigma_eff": 0.15175,
+        "rdp_eps": 351.11,
+        "rdp_alpha": 1.05,
+        "prv_eps": 287.09
+      },
+      "eps3_from_max": {
+        "sigma_eff": 0.13301,
+        "rdp_eps": 434.15,
+        "rdp_alpha": 1.05,
+        "prv_eps": null
+      }
+    },
+    {
+      "topology": "Topo3",
+      "model": "parcae-1.3b_R8",
+      "setup": "core_lora_biasTrue",
+      "library": "Opacus 1.6 (hooks)",
+      "status": "EXACT",
+      "n_samples": 3,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_mean": 0.0
+    },
+    {
+      "topology": "Topo3",
+      "model": "parcae-1.3b_R8",
+      "setup": "core_lora_biasTrue",
+      "library": "ExactDPLoopedGhost",
+      "status": "EXACT",
+      "n_samples": 16,
+      "sens_over_C_max": 1.0,
+      "rel_grad_err_max": 0.0
+    }
+  ]
+}

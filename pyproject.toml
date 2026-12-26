@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dp-shared"
+version = "0.1.0"
+description = "Auditing and exact ghost clipping for DP-SGD engines under parameter sharing."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.6.0",
+    "transformers==4.54.1",
+    "datasets>=2.20.0",
+    "peft>=0.12.0",
+    "fastDP==2.0.0",
+    "opacus==1.6.0",
+    "prv-accountant>=0.2.0",
+    "scipy>=1.11.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
